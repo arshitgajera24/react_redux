@@ -1,0 +1,142 @@
+body {
+    margin: 0;
+    padding: 0;
+    font-family: 'Poppins', sans-serif;
+    background: #121212;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    color: #f0f0f0;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.todo-app {
+    background: #1e1e1e;
+    border-radius: 16px;
+    padding: 30px;
+    width: 420px;
+    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.5);
+    border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+.todo-app h1 {
+    text-align: center;
+    font-size: 2rem;
+    margin-bottom: 20px;
+    color: #00ffc8;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+}
+
+.todo-app .row {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+.todo-app form{
+  width: 100%;
+}
+
+.todo-app input[type="text"] {
+    flex: 1;
+    width: 65%;
+    padding: 12px 15px;
+    border-radius: 10px;
+    border: none;
+    outline: none;
+    font-size: 16px;
+    background-color: #2c2c2c;
+    color: #fff;
+    transition: background 0.3s ease;
+}
+
+.todo-app input[type="text"]::placeholder {
+    color: #999;
+}
+
+.todo-app input[type="text"]:focus {
+    background-color: #333;
+    border: 1px solid #00ffc8;
+}
+
+.todo-app button {
+    padding: 12px 18px;
+    background: #00ffc8;
+    border: none;
+    border-radius: 10px;
+    color: #121212;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.todo-app button:hover {
+    background: #00c4a7;
+    transform: scale(1.05);
+}
+
+.todo-app ul {
+    list-style: none;
+    padding: 0;
+    max-height: 300px;
+    overflow-y: auto;
+}
+
+.todo-app ul li {
+    background-color: #2a2a2a;
+    margin-bottom: 12px;
+    padding: 14px 20px;
+    border-radius: 10px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    color: #f0f0f0;
+    box-shadow: 0 2px 6px rgba(0, 0, 0, 0.3);
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+.todo-app ul li:hover {
+    background-color: #333;
+    transform: translateY(-2px);
+}
+
+/* Task text */
+.todo-app ul li p {
+    margin: 0;
+    font-size: 16px;
+    font-weight: 500;
+    color: #ddd;
+}
+
+/* Delete icon styling */
+.icon-style {
+    font-size: 24px;
+    color: #ff4d4d;
+    cursor: pointer;
+    transition: color 0.3s ease, transform 0.2s ease;
+}
+
+.icon-style:hover {
+    color: #ff1a1a;
+    transform: scale(1.2);
+}
+
+
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-thumb {
+    background: #00ffc8;
+    border-radius: 8px;
+}
